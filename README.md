@@ -64,13 +64,11 @@
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=DINESHLINGAM-6&show_icons=true&theme=radical&rank_icon=github" alt="DINESHLINGAM's GitHub stats" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DINESHLINGAM-6&layout=compact&theme=radical" alt="Top Langs" />
-  </p>
-  <p>
-    <img src="https://streak-stats.demolab.com/?user=DINESHLINGAM-6&theme=radical" alt="GitHub Streak" />
-  </p>
+  <img src="https://github-readme-stats.vercel.app/api?username=DINESHLINGAM-6&show_icons=true&theme=tokyonight&rank_icon=github&hide_border=true" alt="DINESHLINGAM's GitHub stats" />
+
+  <img src="https://streak-stats.demolab.com/?user=DINESHLINGAM-6&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DINESHLINGAM-6&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
 </div>
 
 ---
@@ -78,11 +76,5 @@
 ### 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DINESHLINGAM-6&theme=onedark&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=DINESHLINGAM-6&theme=gruvbox&no-frame=true&column=4&row=2&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 </div>
-
----
-
-<p align="center">
-  ⭐️ Feel free to check out my repositories and contribute! ⭐️
-</p>
