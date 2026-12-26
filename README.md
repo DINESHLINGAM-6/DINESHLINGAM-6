@@ -75,9 +75,9 @@ func Profile() Architect {
   <h3><code>// TELEMETRY</code></h3>
 
   <p>
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=DINESHLINGAM-6&show_icons=true&rank_icon=github&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&icon_color=00ADD8&border_color=1E293B&border_radius=12" alt="GitHub Stats" />
+    <img height="175" src="https://github-stats-extended.vercel.app/api?username=DINESHLINGAM-6&show_icons=true&rank_icon=github&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&icon_color=00ADD8&border_color=1E293B&border_radius=12" alt="GitHub Stats" />
     &nbsp;
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DINESHLINGAM-6&layout=compact&langs_count=8&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Top Languages" />
+    <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DINESHLINGAM-6&layout=compact&langs_count=8&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Top Languages" />
   </p>
 
   <p>
@@ -85,13 +85,13 @@ func Profile() Architect {
   </p>
 
   <p>
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DINESHLINGAM-6&bg_color=0B1120&color=94A3B8&line=00ADD8&point=34D399&area=true&area_color=00ADD8&title_color=38BDF8&hide_border=true&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Pulse" />
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DINESHLINGAM-6&bg_color=0B1120&color=94A3B8&line=00ADD8&point=34D399&area=true&area_color=00ADD8&title_color=38BDF8&hide_border=true&radius=12&custom_title=Contribution%20Pulse" alt="Contribution Pulse" />
   </p>
 
   <details>
-    <summary><sub><b>▸ Expand GitHub Trophies</b></sub></summary>
+    <summary><sub><b>Expand Profile Summary Card</b></sub></summary>
     <br/>
-    <img src="https://github-profile-trophy.vercel.app/?username=DINESHLINGAM-6&theme=tokyonight&no-frame=true&no-bg=true&column=4&row=2&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+    <img width="680" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DINESHLINGAM-6&theme=tokyonight" alt="Profile Summary" />
   </details>
 
   <!-- Animated Obsidian Footer -->
